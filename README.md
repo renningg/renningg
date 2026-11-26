@@ -10,6 +10,6 @@ When one conversation updates a memory, will another use the correction even if 
 
 ## Selected open-source contributions
 
-**GOAT** · I work on the desktop client and on how coding agents use memory. My [macOS packaging change](https://github.com/goat-si/goat/pull/3861) landed: single-architecture releases now build the Computer Use launcher for their target CPU. My open benchmarks test whether agents [use a corrected memory in another thread](https://github.com/goat-si/goat/pull/3922) and [keep project-specific preferences separate](https://github.com/goat-si/goat/pull/3938).
+**GOAT** · I’ve worked on making the desktop app smaller and easier to distribute. I’ve also built evaluations for how coding agents recall and update memories across conversations and projects.
 
-**InvokeAI** · My merged changes help creators [fit selected nodes in the workflow editor](https://github.com/invoke-ai/InvokeAI/pull/10225), [add a raster layer with a custom shortcut](https://github.com/invoke-ai/InvokeAI/pull/10325), and [try lower-resolution MiniMax H3 video drafts](https://github.com/invoke-ai/InvokeAI/pull/10259). My open PRs add [synchronized video comparison](https://github.com/invoke-ai/InvokeAI/pull/10327) and [prompt expansion for H3 video workflows](https://github.com/invoke-ai/InvokeAI/pull/10385).
+**InvokeAI** · I’ve improved the workflow editor and canvas for image and video creation. My video work covers model integration, generation workflows, and tools for comparing results.
