@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112">
+  <title>Two workflow paths meet at a canvas and branch into a timeline</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="0.85" fill="#445264"/>
+    </pattern>
+    <linearGradient id="surface">
+      <stop stop-color="#122535"/><stop offset="1" stop-color="#211e33"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="112" rx="14" fill="url(#surface)"/>
+  <rect width="960" height="112" rx="14" fill="url(#dots)"/>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M0 56h92c35 0 30-26 65-26h76m-141 26c35 0 30 26 65 26h76" stroke="#608e99"/>
+    <path d="M277 30h65c43 0 35 26 79 26h28m-172 26h65c43 0 35-26 79-26" stroke="#84cbbd"/>
+    <path d="M511 56h59c40 0 37-23 76-23h70m-146 23c40 0 37 23 76 23h70" stroke="#b1a2dc"/>
+    <path d="M798 33h32c34 0 32 23 68 23h62m-162 23h32c34 0 32-23 68-23" stroke="#83799d"/>
+  </g>
+  <g fill="#19343c" stroke="#8fdac7" stroke-width="2">
+    <rect x="233" y="18" width="44" height="24" rx="6"/>
+    <rect x="233" y="70" width="44" height="24" rx="6"/>
+  </g>
+  <g fill="none" stroke="#9de0d1" stroke-width="2">
+    <path d="m246 32 6-6 6 6 4-4 4 4"/><circle cx="255" cy="82" r="4"/>
+  </g>
+  <rect x="449" y="36" width="62" height="40" rx="9" fill="#233342" stroke="#ccebe4" stroke-width="2"/>
+  <path d="m468 56 12-8 12 8-12 8z" fill="none" stroke="#ccebe4" stroke-width="2"/>
+  <g fill="#352f4d" stroke="#c3b4eb" stroke-width="2">
+    <rect x="716" y="23" width="82" height="20" rx="5"/>
+    <rect x="716" y="69" width="82" height="20" rx="5"/>
+  </g>
+  <path d="M732 29v8m9-8v8m9-8v8m9-8v8m9-8v8m9-8v8m-45 42h17l6-4 6 8 6-4h13" fill="none" stroke="#c3b4eb" stroke-width="2"/>
+</svg>
